@@ -1,16 +1,19 @@
 """Fixed in Pen.
 
-Attempt 3 for the broken-resolution contest. Attempt 1 (quit gossiping,
-outlasted a sister's engagement) ranked 114/1103 on a self-incriminating
-mechanism plus a specific life detail. Attempt 2 repeated the sister
-lane with extra detail and fell to 184/1785 — novelty decay. This line
-keeps the winning mechanism and changes the scene entirely: resolving
-to stop correcting people, then correcting the CEO's misspelled banner.
-The confession performs the relapse, the duration shrinks to a single
-meeting, and the final beat is a concrete object — the pen, which makes
-the correction permanent and slightly career-limiting. No gym, diet,
-phone, planner, or sister in sight. At 115 characters it sits well
-under the 160-character gate.
+This is attempt 3 for a broken-resolution one-liner contest. What
+worked in attempt 1 was the self-trapping structure: the narrator
+confesses a resolution and, in the very act of telling it, exposes
+the relapse, pinned to one concrete life detail. Attempt 2 stayed
+in the same sister-engagement lane and only added more detail,
+and the rank slid — repeating a scene reads as stale. So this
+version keeps the mechanism and the specificity but moves to an
+entirely fresh setting: a vow to stop correcting people that
+survives exactly one meeting before the narrator fixes the CEO's
+misspelled banner. The shrunken lifespan does the comic timing,
+and the closing object — a pen, not a pencil — makes the relapse
+permanent and a little risky for the narrator's career. No gym,
+diet, phone, planner, or sister anywhere in it. At 115 characters
+it sits comfortably under the 160-character gate.
 """
 
 import os

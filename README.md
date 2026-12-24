@@ -8,7 +8,7 @@
 
 ## Why this line
 
-Attempt 3. Attempt 1 (quit gossiping, outlasted a sister's engagement) ranked 114/1103; attempt 2 repeated the sister lane and fell to 184/1785, so this attempt keeps the winning mechanism — a confession that performs the relapse, a shrunken duration, a concrete final object — in a brand-new scene. One meeting is all it takes before the narrator corrects the CEO's misspelled banner, and "in pen" makes the relapse permanent and slightly career-limiting. It avoids the saturated gym, diet, phone, and planner lanes.
+Attempt 3. Attempt 1 (quit gossiping, outlasted a sister's engagement) ranked 114/1103 on a self-incriminating mechanism plus a specific life detail; attempt 2 repeated the sister lane and fell to 184/1785, so this attempt keeps the winning mechanism — a confession that performs the relapse, a shrunken duration, a concrete final object — in a brand-new scene. One meeting is all it takes before the narrator corrects the CEO's misspelled banner, and "in pen" makes the relapse permanent and slightly career-limiting. It avoids the saturated gym, diet, phone, and planner lanes.
 
 ## Run
 
