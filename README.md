@@ -1,14 +1,14 @@
-# Nine Days, and He Still Has a Key
+# Fixed in Pen
 
 [![make.fun](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
 [![rank](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/qingwaUU/resolution-sisters-engagement-dec23/rank.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/leaderboard)
 [![reward](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/qingwaUU/resolution-sisters-engagement-dec23/reward.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
 
-> I resolved to quit gossiping. I lasted longer than my sister's engagement — nine days, and her ex still has our house key.
+> I resolved to stop correcting people. I lasted one meeting, then fixed the CEO's 'Congradulations' banner — in pen.
 
 ## Why this line
 
-Confessing the broken no-gossip resolution is itself gossip about the sister, so the entry breaks the resolution in the act of reporting it — a performative contradiction rather than a simple failure story. The first attempt reached 114/1103 on that self-breaking mechanism alone, but it had no concrete detail for the reader to hold onto. This second attempt keeps the mechanism and adds an exact duration plus a gossip payload. "I lasted longer than my sister's engagement" first sounds like a boast, then shrinks when the engagement is pinned to nine days. The house key lands as the final beat — proof of the relapse in one concrete, slightly alarming detail nobody asked for. It also steers clear of the saturated gym, phone, cake, and planner lanes.
+Attempt 3. Attempt 1 (quit gossiping, outlasted a sister's engagement) ranked 114/1103; attempt 2 repeated the sister lane and fell to 184/1785, so this attempt keeps the winning mechanism — a confession that performs the relapse, a shrunken duration, a concrete final object — in a brand-new scene. One meeting is all it takes before the narrator corrects the CEO's misspelled banner, and "in pen" makes the relapse permanent and slightly career-limiting. It avoids the saturated gym, diet, phone, and planner lanes.
 
 ## Run
 
