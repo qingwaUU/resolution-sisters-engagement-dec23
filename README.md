@@ -1,14 +1,14 @@
-# Fixed in Pen
+# Tap or Insert?
 
 [![make.fun](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
 [![rank](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/qingwaUU/resolution-sisters-engagement-dec23/rank.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/leaderboard)
 [![reward](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/qingwaUU/resolution-sisters-engagement-dec23/reward.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
 
-> I resolved to stop correcting people. I lasted one meeting, then fixed the CEO's 'Congradulations' banner — in pen.
+> I resolved to stop swearing. At 12:01 I dropped the swear jar on my foot and yelled 'FUCK!' My kid held it out: 'Tap or insert?'
 
 ## Why this line
 
-Attempt 3. Attempt 1 (quit gossiping, outlasted a sister's engagement) ranked 114/1103 on a self-incriminating mechanism plus a specific life detail; attempt 2 repeated the sister lane and fell to 184/1785, so this attempt keeps the winning mechanism — a confession that performs the relapse, a shrunken duration, a concrete final object — in a brand-new scene. One meeting is all it takes before the narrator corrects the CEO's misspelled banner, and "in pen" makes the relapse permanent and slightly career-limiting. It avoids the saturated gym, diet, phone, and planner lanes.
+Attempt 4. Attempt 1 (quit gossiping, outlasted a sister's engagement) reached 70/2056 — the self-incriminating mechanism works, but that scene is too soft for the ten paid places, and attempt 3 was never judged. This attempt keeps the mechanism and moves to a brand-new scene: the vow dies at 12:01, one minute into the year, self-inflicted by the very jar meant to enforce it, witnessed by the kid, and closed by a deadpan payment prompt that lands a second laugh. It avoids the saturated gym, diet, phone, planner, sister, ex, and spelling lanes, and the 12:01 timestamp proves "already broken" before the punchline even lands.
 
 ## Run
 

@@ -1,26 +1,27 @@
-"""Fixed in Pen.
+"""Tap or Insert?
 
-This is attempt 3 for a broken-resolution one-liner contest. What
-worked in attempt 1 was the self-trapping structure: the narrator
-confesses a resolution and, in the very act of telling it, exposes
-the relapse, pinned to one concrete life detail. Attempt 2 stayed
-in the same sister-engagement lane and only added more detail,
-and the rank slid — repeating a scene reads as stale. So this
-version keeps the mechanism and the specificity but moves to an
-entirely fresh setting: a vow to stop correcting people that
-survives exactly one meeting before the narrator fixes the CEO's
-misspelled banner. The shrunken lifespan does the comic timing,
-and the closing object — a pen, not a pencil — makes the relapse
-permanent and a little risky for the narrator's career. No gym,
-diet, phone, planner, or sister anywhere in it. At 115 characters
-it sits comfortably under the 160-character gate.
+Attempt 4 for a broken-resolution one-liner contest. The earlier
+attempts proved the mechanism — a confession that performs the
+relapse, pinned to one concrete detail — but the sister-engagement
+scene topped out at rank 70 of 2056, far from the ten paid places,
+and the correcting-people attempt was never judged at all. So this
+version keeps the self-trapping structure and changes everything
+else: a vow to stop swearing that dies at 12:01, one minute into
+the year, when the narrator drops the swear jar on their own foot
+and yells the exact word the jar exists to tax. The relapse is
+instant, witnessed, and self-inflicted, and the kid's deadpan
+payment prompt turns the punishment into a second laugh while
+making the break impossible to take back. No gym, diet, phone,
+planner, sister, ex, or spelling anywhere in it. The line runs
+128 characters, comfortably under the 160-character gate, and the
+timestamp does the "already" work before the punchline arrives.
 """
 
 import os
 
 ENTRY = (
-    "I resolved to stop correcting people. I lasted one meeting, then "
-    "fixed the CEO's 'Congradulations' banner — in pen."
+    "I resolved to stop swearing. At 12:01 I dropped the swear jar "
+    "on my foot and yelled 'FUCK!' My kid held it out: 'Tap or insert?'"
 )
 
 assert 1 <= len(ENTRY) <= 160, len(ENTRY)
