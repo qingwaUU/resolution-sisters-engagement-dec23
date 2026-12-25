@@ -1,27 +1,27 @@
-"""Tap or Insert?
+"""Outlasted My Last Roommate
 
-Attempt 4 for a broken-resolution one-liner contest. The earlier
-attempts proved the mechanism — a confession that performs the
-relapse, pinned to one concrete detail — but the sister-engagement
-scene topped out at rank 70 of 2056, far from the ten paid places,
-and the correcting-people attempt was never judged at all. So this
-version keeps the self-trapping structure and changes everything
-else: a vow to stop swearing that dies at 12:01, one minute into
-the year, when the narrator drops the swear jar on their own foot
-and yells the exact word the jar exists to tax. The relapse is
-instant, witnessed, and self-inflicted, and the kid's deadpan
-payment prompt turns the punishment into a second laugh while
-making the break impossible to take back. No gym, diet, phone,
-planner, sister, ex, or spelling anywhere in it. The line runs
-128 characters, comfortably under the 160-character gate, and the
-timestamp does the "already" work before the punchline arrives.
+Attempt 5 for a broken-resolution one-liner contest. Attempt 1,
+the gossip vow that outlasted a sister's engagement, was the best
+so far at rank 70 of 2056, so this version returns to that winning
+family — personal, specific, self-deprecating, measured against a
+concrete duration — with a genuinely new scene. The declutter vow
+did not die in a dramatic relapse; it died of neglect, one bag by
+the door that stayed so long it became a resident. The roommate
+comparison gives the neglect a yardstick anyone can picture, and
+the mail carrier stacking packages on the bag is the outside
+witness delivering the verdict: the clutter is furniture now.
+No gym, diet, phone, planner, sister, ex, or swear jar anywhere
+in it, and nothing abstract for a judge to skim past. The final
+wording was tightened in a second pass so the roommate yardstick
+lands mid-line and the furniture verdict closes it.
 """
 
 import os
 
 ENTRY = (
-    "I resolved to stop swearing. At 12:01 I dropped the swear jar "
-    "on my foot and yelled 'FUCK!' My kid held it out: 'Tap or insert?'"
+    "I resolved to declutter in January. The donation bag by my door "
+    "has outlasted my last roommate, and the mail carrier now stacks "
+    "packages on it like furniture."
 )
 
 assert 1 <= len(ENTRY) <= 160, len(ENTRY)
