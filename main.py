@@ -1,27 +1,27 @@
-"""Outlasted My Last Roommate
+"""Introduced Luis to Luis
 
-Attempt 5 for a broken-resolution one-liner contest. Attempt 1,
-the gossip vow that outlasted a sister's engagement, was the best
-so far at rank 70 of 2056, so this version returns to that winning
-family — personal, specific, self-deprecating, measured against a
-concrete duration — with a genuinely new scene. The declutter vow
-did not die in a dramatic relapse; it died of neglect, one bag by
-the door that stayed so long it became a resident. The roommate
-comparison gives the neglect a yardstick anyone can picture, and
-the mail carrier stacking packages on the bag is the outside
-witness delivering the verdict: the clutter is furniture now.
-No gym, diet, phone, planner, sister, ex, or swear jar anywhere
-in it, and nothing abstract for a judge to skim past. The final
-wording was tightened in a second pass so the roommate yardstick
-lands mid-line and the furniture verdict closes it.
+Attempt 6, the last one, for a broken-resolution one-liner contest.
+Attempt 1, the gossip vow measured against a sister's engagement,
+was the best so far at rank 70 of 2056; the generic card-tap and
+declutter scenes fell to 435 and 768. So this final attempt returns
+to attempt 1's winning family — a personal, specific, self-
+deprecating confession with a concrete person and a concrete date —
+in a scene none of the earlier attempts touched. The vow to
+remember names does not die in a vague relapse; it dies on
+January 3, in front of the victim, twice. Introducing Luis to Luis
+is the instant visual, and stepping back to let the two Luises sort
+it out is the cowardice that closes the line. No gym, diet, phone,
+planner, sister, ex, swear jar, declutter bag, or card reader
+anywhere in it. A second pass pinned the break to January 3 and
+gave the ending its plural: the two Luises, sorting it out.
 """
 
 import os
 
 ENTRY = (
-    "I resolved to declutter in January. The donation bag by my door "
-    "has outlasted my last roommate, and the mail carrier now stacks "
-    "packages on it like furniture."
+    "I resolved to remember names this year. On January 3, I "
+    "introduced my neighbor Luis to Luis, then let the two Luises "
+    "sort it out."
 )
 
 assert 1 <= len(ENTRY) <= 160, len(ENTRY)
